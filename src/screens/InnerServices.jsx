@@ -10,6 +10,7 @@ import Reviews from '../sections/Home/TestimonialsSection';
 import CTA from '../sections/Home/FinalCTASection'; 
 import { COLORS } from '../utils/colors';
 import { SERVICES_DATA } from '../utils/innerServiceData';
+import useSEO from '../hooks/useSEO';
 
 const InnerServices = () => {
     const { slug } = useParams();
@@ -18,6 +19,14 @@ const InnerServices = () => {
     
     // Fetch data for the current slug. If not found, you can optionally fallback or return a 404/NotFound component.
     const pageData = SERVICES_DATA[slug];
+
+    // Dynamic SEO Metadata
+    useSEO({
+        title: pageData?.meta?.title,
+        description: pageData?.meta?.description,
+        keywords: pageData?.meta?.keywords,
+        canonical: pageData?.meta?.canonical || `/services/${slug}`
+    });
 
     useEffect(() => {
         // Scroll to top whenever the URL slug changes

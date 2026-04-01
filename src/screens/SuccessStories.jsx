@@ -5,8 +5,15 @@ import { ArrowRight, Award, BookOpen, CheckCircle2, DollarSign, Globe, Quote, Ta
 import { AnimatePresence, motion } from "framer-motion";
 import FinalCTASection from "../sections/Home/FinalCTASection";
 import Header from "../components/Header/Header";
+import useSEO from "../hooks/useSEO";
 
 export default function SuccessStories() {
+  useSEO({
+    title: "Author Success Stories | Epic Story Publishing",
+    description: "Discover real author success stories and testimonials. See how we've helped writers transform their manuscripts into bestselling books and global brands.",
+    keywords: "author success stories, book publishing testimonials, bestseller case studies, author branding success",
+    canonical: "/successStories"
+  });
   const [selectedAuthor, setSelectedAuthor] = useState(0);
 
   const authors = [
@@ -149,7 +156,7 @@ export default function SuccessStories() {
       />
 
       {/* Overall Stats */}
-      <section className="py-16 bg-white">
+      {/* <section className="py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
             {overallStats.map((stat, index) => (
@@ -177,7 +184,7 @@ export default function SuccessStories() {
             ))}
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* Bento Box Layout - Screenshot Style */}
       <section className="py-16 sm:py-24 bg-gradient-to-b from-white to-[#F9FAFB]">

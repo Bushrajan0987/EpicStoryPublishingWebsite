@@ -7,6 +7,7 @@ import { Button } from "../components/Button/Button";
 import { COLORS } from "../utils/colors";
 import { PORTFOLIO_DATA } from "../utils/portfoliodata";
 import FinalCTASection from "../sections/Home/FinalCTASection";
+import useSEO from "../hooks/useSEO";
 
 export default function PortfolioDetails() {
   const location = useLocation();
@@ -15,6 +16,14 @@ export default function PortfolioDetails() {
 
   // Find book from PORTFOLIO_DATA
   const book = PORTFOLIO_DATA.find((b) => b.id === parseInt(bookId)) || PORTFOLIO_DATA[0];
+
+  // Dynamic SEO Metadata
+  useSEO({
+    title: `${book.title} | Portfolio | Epic Story Publishing`,
+    description: book.description ? book.description.substring(0, 160) : `Check out ${book.title}, a ${book.category} masterpiece published by Epic Story Publishing.`,
+    keywords: `${book.category}, ${book.author}, book portfolio, published work`,
+    canonical: `/Portfolio-Details?id=${book.id}`
+  });
 
   return (
     <div className="min-h-screen bg-[#F9FAFB] pt-16">

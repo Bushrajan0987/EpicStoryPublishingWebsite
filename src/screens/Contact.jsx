@@ -3,8 +3,15 @@ import { COLORS } from "../utils/colors";
 import { Send, CheckCircle } from "lucide-react";
 import { Button } from "../components/Button/Button";
 import Header from "../components/Header/Header";
+import useSEO from "../hooks/useSEO";
 
 export default function Contact() {
+    useSEO({
+        title: "Contact Epic Story Publishing | Start Your Book Now",
+        description: "Ready to transform your manuscript into a bestseller? Contact Epic Story Publishing today. We are here to help bring your vision to life.",
+        keywords: "contact publisher, book publishing inquiry, hire book designer, author support",
+        canonical: "/contact"
+    });
     const [formData, setFormData] = useState({
         name: "",
         email: "",

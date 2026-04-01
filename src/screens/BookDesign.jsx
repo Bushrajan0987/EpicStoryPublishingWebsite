@@ -16,8 +16,15 @@ import {
 import { Button } from "../components/Button/Button";
 import { Card, CardContent } from "../components/Card/Card";
 import { COLORS } from "../utils/colors";
+import useSEO from "../hooks/useSEO";
 
 export default function BookDesign() {
+  useSEO({
+    title: "Professional Book Design & Interior Layout Services",
+    description: "Transform your manuscript into a beautifully designed book. We offer professional interior layouts, typography, and visual elements for print and digital publishing.",
+    keywords: "book design, interior layout, book typography, professional book designer, multi-format publishing",
+    canonical: "/BookDesign"
+  });
   const features = [
     {
       icon: Type,

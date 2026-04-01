@@ -1,4 +1,4 @@
-﻿export const SERVICES_DATA = {
+export const SERVICES_DATA = {
     "song-writing": {
         hero: {
             title1: "Give Your Emotions a Voice",
@@ -50,8 +50,14 @@
                 { icon: "CircleDollarSign", title: "Melody Option Available", description: "Want more than just lyrics? Hire a songwriter for custom melodies, vocal recordings, or simple guide tracks so you can hear how your song could sound when performed or produced." },
                 { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out or stuck with something that doesn't feel right." }
             ]
+        },
+        meta: {
+            title: "Professional Songwriting Services | Top Lyricists for Hire",
+            description: "Turn your emotions into music with our professional songwriting services. Our lyricists and rhyme writers help you create honest, moving, and original songs.",
+            keywords: "songwriting services, hire a songwriter, lyricist for hire, rhyme writers, original lyrics",
+            canonical: "/services/song-writing"
         }
-    }    ,
+    },
     "story-writing": {
         hero: {
             title1: "Bring Your Vision to Life",
@@ -101,10 +107,10 @@
                 { icon: "Laptop", title: "Professional Execution", description: "Our Story Writing team has experience working with diverse clients and brands. We deliver with heart and clarity." },
                 { icon: "Eye", title: "Custom-Tailored Solutions", description: "We don't recycle templates. Your project is crafted from scratch to match your tone and the exact message you want to express." },
                 { icon: "CircleDollarSign", title: "Flexible Options", description: "Want more than the basics? Rely on us for comprehensive solutions so you can see your project reach its full potential." },
-                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out."}
+                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out." }
             ]
         }
-    }    ,
+    },
     "memoir-writing": {
         hero: {
             title1: "Bring Your Vision to Life",
@@ -154,10 +160,10 @@
                 { icon: "Laptop", title: "Professional Execution", description: "Our Memoir Writing team has experience working with diverse clients and brands. We deliver with heart and clarity." },
                 { icon: "Eye", title: "Custom-Tailored Solutions", description: "We don't recycle templates. Your project is crafted from scratch to match your tone and the exact message you want to express." },
                 { icon: "CircleDollarSign", title: "Flexible Options", description: "Want more than the basics? Rely on us for comprehensive solutions so you can see your project reach its full potential." },
-                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out."}
+                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out." }
             ]
         }
-    }    ,
+    },
     "rhymes-writing": {
         hero: {
             title1: "Bring Your Vision to Life",
@@ -207,10 +213,10 @@
                 { icon: "Laptop", title: "Professional Execution", description: "Our Rhymes Writing team has experience working with diverse clients and brands. We deliver with heart and clarity." },
                 { icon: "Eye", title: "Custom-Tailored Solutions", description: "We don't recycle templates. Your project is crafted from scratch to match your tone and the exact message you want to express." },
                 { icon: "CircleDollarSign", title: "Flexible Options", description: "Want more than the basics? Rely on us for comprehensive solutions so you can see your project reach its full potential." },
-                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out."}
+                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out." }
             ]
         }
-    }    ,
+    },
     "climate-book-writing": {
         hero: {
             title1: "Bring Your Vision to Life",
@@ -260,10 +266,10 @@
                 { icon: "Laptop", title: "Professional Execution", description: "Our Climate Book Writing team has experience working with diverse clients and brands. We deliver with heart and clarity." },
                 { icon: "Eye", title: "Custom-Tailored Solutions", description: "We don't recycle templates. Your project is crafted from scratch to match your tone and the exact message you want to express." },
                 { icon: "CircleDollarSign", title: "Flexible Options", description: "Want more than the basics? Rely on us for comprehensive solutions so you can see your project reach its full potential." },
-                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out."}
+                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out." }
             ]
         }
-    }    ,
+    },
     "biography-writing": {
         hero: {
             title1: "Bring Your Vision to Life",
@@ -313,10 +319,10 @@
                 { icon: "Laptop", title: "Professional Execution", description: "Our Biography Writing team has experience working with diverse clients and brands. We deliver with heart and clarity." },
                 { icon: "Eye", title: "Custom-Tailored Solutions", description: "We don't recycle templates. Your project is crafted from scratch to match your tone and the exact message you want to express." },
                 { icon: "CircleDollarSign", title: "Flexible Options", description: "Want more than the basics? Rely on us for comprehensive solutions so you can see your project reach its full potential." },
-                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out."}
+                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out." }
             ]
         }
-    }    ,
+    },
     "seo-content-writing": {
         hero: {
             title1: "Bring Your Vision to Life",
@@ -366,10 +372,10 @@
                 { icon: "Laptop", title: "Professional Execution", description: "Our Seo Content Writing team has experience working with diverse clients and brands. We deliver with heart and clarity." },
                 { icon: "Eye", title: "Custom-Tailored Solutions", description: "We don't recycle templates. Your project is crafted from scratch to match your tone and the exact message you want to express." },
                 { icon: "CircleDollarSign", title: "Flexible Options", description: "Want more than the basics? Rely on us for comprehensive solutions so you can see your project reach its full potential." },
-                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out."}
+                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out." }
             ]
         }
-    }    ,
+    },
     "script-writing": {
         hero: {
             title1: "Bring Your Vision to Life",
@@ -419,10 +425,10 @@
                 { icon: "Laptop", title: "Professional Execution", description: "Our Script Writing team has experience working with diverse clients and brands. We deliver with heart and clarity." },
                 { icon: "Eye", title: "Custom-Tailored Solutions", description: "We don't recycle templates. Your project is crafted from scratch to match your tone and the exact message you want to express." },
                 { icon: "CircleDollarSign", title: "Flexible Options", description: "Want more than the basics? Rely on us for comprehensive solutions so you can see your project reach its full potential." },
-                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out."}
+                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out." }
             ]
         }
-    }    ,
+    },
     "novel-writing": {
         hero: {
             title1: "Bring Your Vision to Life",
@@ -472,10 +478,10 @@
                 { icon: "Laptop", title: "Professional Execution", description: "Our Novel Writing team has experience working with diverse clients and brands. We deliver with heart and clarity." },
                 { icon: "Eye", title: "Custom-Tailored Solutions", description: "We don't recycle templates. Your project is crafted from scratch to match your tone and the exact message you want to express." },
                 { icon: "CircleDollarSign", title: "Flexible Options", description: "Want more than the basics? Rely on us for comprehensive solutions so you can see your project reach its full potential." },
-                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out."}
+                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out." }
             ]
         }
-    }    ,
+    },
     "speech-writing": {
         hero: {
             title1: "Bring Your Vision to Life",
@@ -525,10 +531,10 @@
                 { icon: "Laptop", title: "Professional Execution", description: "Our Speech Writing team has experience working with diverse clients and brands. We deliver with heart and clarity." },
                 { icon: "Eye", title: "Custom-Tailored Solutions", description: "We don't recycle templates. Your project is crafted from scratch to match your tone and the exact message you want to express." },
                 { icon: "CircleDollarSign", title: "Flexible Options", description: "Want more than the basics? Rely on us for comprehensive solutions so you can see your project reach its full potential." },
-                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out."}
+                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out." }
             ]
         }
-    }    ,
+    },
     "movie-writing": {
         hero: {
             title1: "Bring Your Vision to Life",
@@ -578,10 +584,10 @@
                 { icon: "Laptop", title: "Professional Execution", description: "Our Movie Writing team has experience working with diverse clients and brands. We deliver with heart and clarity." },
                 { icon: "Eye", title: "Custom-Tailored Solutions", description: "We don't recycle templates. Your project is crafted from scratch to match your tone and the exact message you want to express." },
                 { icon: "CircleDollarSign", title: "Flexible Options", description: "Want more than the basics? Rely on us for comprehensive solutions so you can see your project reach its full potential." },
-                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out."}
+                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out." }
             ]
         }
-    }    ,
+    },
     "military-fiction-writing": {
         hero: {
             title1: "Bring Your Vision to Life",
@@ -631,10 +637,10 @@
                 { icon: "Laptop", title: "Professional Execution", description: "Our Military Fiction Writing team has experience working with diverse clients and brands. We deliver with heart and clarity." },
                 { icon: "Eye", title: "Custom-Tailored Solutions", description: "We don't recycle templates. Your project is crafted from scratch to match your tone and the exact message you want to express." },
                 { icon: "CircleDollarSign", title: "Flexible Options", description: "Want more than the basics? Rely on us for comprehensive solutions so you can see your project reach its full potential." },
-                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out."}
+                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out." }
             ]
         }
-    }    ,
+    },
     "children-s-books": {
         hero: {
             title1: "Bring Your Vision to Life",
@@ -684,10 +690,10 @@
                 { icon: "Laptop", title: "Professional Execution", description: "Our Children's Books team has experience working with diverse clients and brands. We deliver with heart and clarity." },
                 { icon: "Eye", title: "Custom-Tailored Solutions", description: "We don't recycle templates. Your project is crafted from scratch to match your tone and the exact message you want to express." },
                 { icon: "CircleDollarSign", title: "Flexible Options", description: "Want more than the basics? Rely on us for comprehensive solutions so you can see your project reach its full potential." },
-                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out."}
+                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out." }
             ]
         }
-    }    ,
+    },
     "book-writing-services": {
         hero: {
             title1: "Bring Your Vision to Life",
@@ -737,10 +743,10 @@
                 { icon: "Laptop", title: "Professional Execution", description: "Our Book Writing Services team has experience working with diverse clients and brands. We deliver with heart and clarity." },
                 { icon: "Eye", title: "Custom-Tailored Solutions", description: "We don't recycle templates. Your project is crafted from scratch to match your tone and the exact message you want to express." },
                 { icon: "CircleDollarSign", title: "Flexible Options", description: "Want more than the basics? Rely on us for comprehensive solutions so you can see your project reach its full potential." },
-                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out."}
+                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out." }
             ]
         }
-    }    ,
+    },
     "non-fiction-writing": {
         hero: {
             title1: "Bring Your Vision to Life",
@@ -790,10 +796,10 @@
                 { icon: "Laptop", title: "Professional Execution", description: "Our Non-fiction Writing team has experience working with diverse clients and brands. We deliver with heart and clarity." },
                 { icon: "Eye", title: "Custom-Tailored Solutions", description: "We don't recycle templates. Your project is crafted from scratch to match your tone and the exact message you want to express." },
                 { icon: "CircleDollarSign", title: "Flexible Options", description: "Want more than the basics? Rely on us for comprehensive solutions so you can see your project reach its full potential." },
-                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out."}
+                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out." }
             ]
         }
-    }    ,
+    },
     "ebook-writing": {
         hero: {
             title1: "Bring Your Vision to Life",
@@ -843,10 +849,10 @@
                 { icon: "Laptop", title: "Professional Execution", description: "Our Ebook Writing team has experience working with diverse clients and brands. We deliver with heart and clarity." },
                 { icon: "Eye", title: "Custom-Tailored Solutions", description: "We don't recycle templates. Your project is crafted from scratch to match your tone and the exact message you want to express." },
                 { icon: "CircleDollarSign", title: "Flexible Options", description: "Want more than the basics? Rely on us for comprehensive solutions so you can see your project reach its full potential." },
-                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out."}
+                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out." }
             ]
         }
-    }    ,
+    },
     "cookbook-writing": {
         hero: {
             title1: "Bring Your Vision to Life",
@@ -896,10 +902,10 @@
                 { icon: "Laptop", title: "Professional Execution", description: "Our Cookbook Writing team has experience working with diverse clients and brands. We deliver with heart and clarity." },
                 { icon: "Eye", title: "Custom-Tailored Solutions", description: "We don't recycle templates. Your project is crafted from scratch to match your tone and the exact message you want to express." },
                 { icon: "CircleDollarSign", title: "Flexible Options", description: "Want more than the basics? Rely on us for comprehensive solutions so you can see your project reach its full potential." },
-                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out."}
+                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out." }
             ]
         }
-    }    ,
+    },
     "autobiography": {
         hero: {
             title1: "Bring Your Vision to Life",
@@ -949,10 +955,10 @@
                 { icon: "Laptop", title: "Professional Execution", description: "Our Autobiography team has experience working with diverse clients and brands. We deliver with heart and clarity." },
                 { icon: "Eye", title: "Custom-Tailored Solutions", description: "We don't recycle templates. Your project is crafted from scratch to match your tone and the exact message you want to express." },
                 { icon: "CircleDollarSign", title: "Flexible Options", description: "Want more than the basics? Rely on us for comprehensive solutions so you can see your project reach its full potential." },
-                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out."}
+                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out." }
             ]
         }
-    }    ,
+    },
     "hip-hop-writing": {
         hero: {
             title1: "Bring Your Vision to Life",
@@ -1002,10 +1008,10 @@
                 { icon: "Laptop", title: "Professional Execution", description: "Our Hip Hop Writing team has experience working with diverse clients and brands. We deliver with heart and clarity." },
                 { icon: "Eye", title: "Custom-Tailored Solutions", description: "We don't recycle templates. Your project is crafted from scratch to match your tone and the exact message you want to express." },
                 { icon: "CircleDollarSign", title: "Flexible Options", description: "Want more than the basics? Rely on us for comprehensive solutions so you can see your project reach its full potential." },
-                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out."}
+                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out." }
             ]
         }
-    }    ,
+    },
     "narrative-writing": {
         hero: {
             title1: "Bring Your Vision to Life",
@@ -1055,10 +1061,10 @@
                 { icon: "Laptop", title: "Professional Execution", description: "Our Narrative Writing team has experience working with diverse clients and brands. We deliver with heart and clarity." },
                 { icon: "Eye", title: "Custom-Tailored Solutions", description: "We don't recycle templates. Your project is crafted from scratch to match your tone and the exact message you want to express." },
                 { icon: "CircleDollarSign", title: "Flexible Options", description: "Want more than the basics? Rely on us for comprehensive solutions so you can see your project reach its full potential." },
-                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out."}
+                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out." }
             ]
         }
-    }    ,
+    },
     "wiki-writing": {
         hero: {
             title1: "Bring Your Vision to Life",
@@ -1108,10 +1114,10 @@
                 { icon: "Laptop", title: "Professional Execution", description: "Our Wiki Writing team has experience working with diverse clients and brands. We deliver with heart and clarity." },
                 { icon: "Eye", title: "Custom-Tailored Solutions", description: "We don't recycle templates. Your project is crafted from scratch to match your tone and the exact message you want to express." },
                 { icon: "CircleDollarSign", title: "Flexible Options", description: "Want more than the basics? Rely on us for comprehensive solutions so you can see your project reach its full potential." },
-                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out."}
+                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out." }
             ]
         }
-    }    ,
+    },
     "comedy-writing": {
         hero: {
             title1: "Bring Your Vision to Life",
@@ -1161,10 +1167,10 @@
                 { icon: "Laptop", title: "Professional Execution", description: "Our Comedy Writing team has experience working with diverse clients and brands. We deliver with heart and clarity." },
                 { icon: "Eye", title: "Custom-Tailored Solutions", description: "We don't recycle templates. Your project is crafted from scratch to match your tone and the exact message you want to express." },
                 { icon: "CircleDollarSign", title: "Flexible Options", description: "Want more than the basics? Rely on us for comprehensive solutions so you can see your project reach its full potential." },
-                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out."}
+                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out." }
             ]
         }
-    }    ,
+    },
     "screen-writing": {
         hero: {
             title1: "Bring Your Vision to Life",
@@ -1214,10 +1220,10 @@
                 { icon: "Laptop", title: "Professional Execution", description: "Our Screen Writing team has experience working with diverse clients and brands. We deliver with heart and clarity." },
                 { icon: "Eye", title: "Custom-Tailored Solutions", description: "We don't recycle templates. Your project is crafted from scratch to match your tone and the exact message you want to express." },
                 { icon: "CircleDollarSign", title: "Flexible Options", description: "Want more than the basics? Rely on us for comprehensive solutions so you can see your project reach its full potential." },
-                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out."}
+                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out." }
             ]
         }
-    }    ,
+    },
     "comic-book-writing": {
         hero: {
             title1: "Bring Your Vision to Life",
@@ -1267,10 +1273,10 @@
                 { icon: "Laptop", title: "Professional Execution", description: "Our Comic Book Writing team has experience working with diverse clients and brands. We deliver with heart and clarity." },
                 { icon: "Eye", title: "Custom-Tailored Solutions", description: "We don't recycle templates. Your project is crafted from scratch to match your tone and the exact message you want to express." },
                 { icon: "CircleDollarSign", title: "Flexible Options", description: "Want more than the basics? Rely on us for comprehensive solutions so you can see your project reach its full potential." },
-                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out."}
+                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out." }
             ]
         }
-    }    ,
+    },
     "business-book": {
         hero: {
             title1: "Bring Your Vision to Life",
@@ -1320,10 +1326,10 @@
                 { icon: "Laptop", title: "Professional Execution", description: "Our Business Book team has experience working with diverse clients and brands. We deliver with heart and clarity." },
                 { icon: "Eye", title: "Custom-Tailored Solutions", description: "We don't recycle templates. Your project is crafted from scratch to match your tone and the exact message you want to express." },
                 { icon: "CircleDollarSign", title: "Flexible Options", description: "Want more than the basics? Rely on us for comprehensive solutions so you can see your project reach its full potential." },
-                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out."}
+                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out." }
             ]
         }
-    }    ,
+    },
     "action-adventure": {
         hero: {
             title1: "Bring Your Vision to Life",
@@ -1373,10 +1379,10 @@
                 { icon: "Laptop", title: "Professional Execution", description: "Our Action Adventure team has experience working with diverse clients and brands. We deliver with heart and clarity." },
                 { icon: "Eye", title: "Custom-Tailored Solutions", description: "We don't recycle templates. Your project is crafted from scratch to match your tone and the exact message you want to express." },
                 { icon: "CircleDollarSign", title: "Flexible Options", description: "Want more than the basics? Rely on us for comprehensive solutions so you can see your project reach its full potential." },
-                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out."}
+                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out." }
             ]
         }
-    }    ,
+    },
     "fantasy-writing": {
         hero: {
             title1: "Bring Your Vision to Life",
@@ -1426,10 +1432,10 @@
                 { icon: "Laptop", title: "Professional Execution", description: "Our Fantasy Writing team has experience working with diverse clients and brands. We deliver with heart and clarity." },
                 { icon: "Eye", title: "Custom-Tailored Solutions", description: "We don't recycle templates. Your project is crafted from scratch to match your tone and the exact message you want to express." },
                 { icon: "CircleDollarSign", title: "Flexible Options", description: "Want more than the basics? Rely on us for comprehensive solutions so you can see your project reach its full potential." },
-                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out."}
+                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out." }
             ]
         }
-    }    ,
+    },
     "sci-fi-writing": {
         hero: {
             title1: "Bring Your Vision to Life",
@@ -1479,10 +1485,10 @@
                 { icon: "Laptop", title: "Professional Execution", description: "Our Sci-fi Writing team has experience working with diverse clients and brands. We deliver with heart and clarity." },
                 { icon: "Eye", title: "Custom-Tailored Solutions", description: "We don't recycle templates. Your project is crafted from scratch to match your tone and the exact message you want to express." },
                 { icon: "CircleDollarSign", title: "Flexible Options", description: "Want more than the basics? Rely on us for comprehensive solutions so you can see your project reach its full potential." },
-                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out."}
+                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out." }
             ]
         }
-    }    ,
+    },
     "horror-writing": {
         hero: {
             title1: "Bring Your Vision to Life",
@@ -1532,10 +1538,10 @@
                 { icon: "Laptop", title: "Professional Execution", description: "Our Horror Writing team has experience working with diverse clients and brands. We deliver with heart and clarity." },
                 { icon: "Eye", title: "Custom-Tailored Solutions", description: "We don't recycle templates. Your project is crafted from scratch to match your tone and the exact message you want to express." },
                 { icon: "CircleDollarSign", title: "Flexible Options", description: "Want more than the basics? Rely on us for comprehensive solutions so you can see your project reach its full potential." },
-                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out."}
+                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out." }
             ]
         }
-    }    ,
+    },
     "romance-book-writing": {
         hero: {
             title1: "Bring Your Vision to Life",
@@ -1585,10 +1591,10 @@
                 { icon: "Laptop", title: "Professional Execution", description: "Our Romance Book Writing team has experience working with diverse clients and brands. We deliver with heart and clarity." },
                 { icon: "Eye", title: "Custom-Tailored Solutions", description: "We don't recycle templates. Your project is crafted from scratch to match your tone and the exact message you want to express." },
                 { icon: "CircleDollarSign", title: "Flexible Options", description: "Want more than the basics? Rely on us for comprehensive solutions so you can see your project reach its full potential." },
-                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out."}
+                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out." }
             ]
         }
-    }    ,
+    },
     "fiction-writing-service": {
         hero: {
             title1: "Bring Your Vision to Life",
@@ -1638,10 +1644,10 @@
                 { icon: "Laptop", title: "Professional Execution", description: "Our Fiction Writing Service team has experience working with diverse clients and brands. We deliver with heart and clarity." },
                 { icon: "Eye", title: "Custom-Tailored Solutions", description: "We don't recycle templates. Your project is crafted from scratch to match your tone and the exact message you want to express." },
                 { icon: "CircleDollarSign", title: "Flexible Options", description: "Want more than the basics? Rely on us for comprehensive solutions so you can see your project reach its full potential." },
-                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out."}
+                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out." }
             ]
         }
-    }    ,
+    },
     "book-formatting": {
         hero: {
             title1: "Bring Your Vision to Life",
@@ -1691,10 +1697,10 @@
                 { icon: "Laptop", title: "Professional Execution", description: "Our Book Formatting team has experience working with diverse clients and brands. We deliver with heart and clarity." },
                 { icon: "Eye", title: "Custom-Tailored Solutions", description: "We don't recycle templates. Your project is crafted from scratch to match your tone and the exact message you want to express." },
                 { icon: "CircleDollarSign", title: "Flexible Options", description: "Want more than the basics? Rely on us for comprehensive solutions so you can see your project reach its full potential." },
-                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out."}
+                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out." }
             ]
         }
-    }    ,
+    },
     "children-s-book-editors": {
         hero: {
             title1: "Bring Your Vision to Life",
@@ -1744,10 +1750,10 @@
                 { icon: "Laptop", title: "Professional Execution", description: "Our Children's Book Editors team has experience working with diverse clients and brands. We deliver with heart and clarity." },
                 { icon: "Eye", title: "Custom-Tailored Solutions", description: "We don't recycle templates. Your project is crafted from scratch to match your tone and the exact message you want to express." },
                 { icon: "CircleDollarSign", title: "Flexible Options", description: "Want more than the basics? Rely on us for comprehensive solutions so you can see your project reach its full potential." },
-                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out."}
+                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out." }
             ]
         }
-    }    ,
+    },
     "book-proofreading": {
         hero: {
             title1: "Bring Your Vision to Life",
@@ -1797,10 +1803,10 @@
                 { icon: "Laptop", title: "Professional Execution", description: "Our Book Proofreading team has experience working with diverse clients and brands. We deliver with heart and clarity." },
                 { icon: "Eye", title: "Custom-Tailored Solutions", description: "We don't recycle templates. Your project is crafted from scratch to match your tone and the exact message you want to express." },
                 { icon: "CircleDollarSign", title: "Flexible Options", description: "Want more than the basics? Rely on us for comprehensive solutions so you can see your project reach its full potential." },
-                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out."}
+                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out." }
             ]
         }
-    }    ,
+    },
     "book-editing": {
         hero: {
             title1: "Bring Your Vision to Life",
@@ -1850,10 +1856,10 @@
                 { icon: "Laptop", title: "Professional Execution", description: "Our Book Editing team has experience working with diverse clients and brands. We deliver with heart and clarity." },
                 { icon: "Eye", title: "Custom-Tailored Solutions", description: "We don't recycle templates. Your project is crafted from scratch to match your tone and the exact message you want to express." },
                 { icon: "CircleDollarSign", title: "Flexible Options", description: "Want more than the basics? Rely on us for comprehensive solutions so you can see your project reach its full potential." },
-                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out."}
+                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out." }
             ]
         }
-    }    ,
+    },
     "book-review-services": {
         hero: {
             title1: "Bring Your Vision to Life",
@@ -1903,10 +1909,10 @@
                 { icon: "Laptop", title: "Professional Execution", description: "Our Book Review Services team has experience working with diverse clients and brands. We deliver with heart and clarity." },
                 { icon: "Eye", title: "Custom-Tailored Solutions", description: "We don't recycle templates. Your project is crafted from scratch to match your tone and the exact message you want to express." },
                 { icon: "CircleDollarSign", title: "Flexible Options", description: "Want more than the basics? Rely on us for comprehensive solutions so you can see your project reach its full potential." },
-                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out."}
+                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out." }
             ]
         }
-    }    ,
+    },
     "poetry-editing-services": {
         hero: {
             title1: "Bring Your Vision to Life",
@@ -1956,10 +1962,10 @@
                 { icon: "Laptop", title: "Professional Execution", description: "Our Poetry Editing Services team has experience working with diverse clients and brands. We deliver with heart and clarity." },
                 { icon: "Eye", title: "Custom-Tailored Solutions", description: "We don't recycle templates. Your project is crafted from scratch to match your tone and the exact message you want to express." },
                 { icon: "CircleDollarSign", title: "Flexible Options", description: "Want more than the basics? Rely on us for comprehensive solutions so you can see your project reach its full potential." },
-                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out."}
+                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out." }
             ]
         }
-    }    ,
+    },
     "christian-book-editors": {
         hero: {
             title1: "Bring Your Vision to Life",
@@ -2009,10 +2015,10 @@
                 { icon: "Laptop", title: "Professional Execution", description: "Our Christian Book Editors team has experience working with diverse clients and brands. We deliver with heart and clarity." },
                 { icon: "Eye", title: "Custom-Tailored Solutions", description: "We don't recycle templates. Your project is crafted from scratch to match your tone and the exact message you want to express." },
                 { icon: "CircleDollarSign", title: "Flexible Options", description: "Want more than the basics? Rely on us for comprehensive solutions so you can see your project reach its full potential." },
-                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out."}
+                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out." }
             ]
         }
-    }    ,
+    },
     "novel-editing": {
         hero: {
             title1: "Bring Your Vision to Life",
@@ -2062,10 +2068,10 @@
                 { icon: "Laptop", title: "Professional Execution", description: "Our Novel Editing team has experience working with diverse clients and brands. We deliver with heart and clarity." },
                 { icon: "Eye", title: "Custom-Tailored Solutions", description: "We don't recycle templates. Your project is crafted from scratch to match your tone and the exact message you want to express." },
                 { icon: "CircleDollarSign", title: "Flexible Options", description: "Want more than the basics? Rely on us for comprehensive solutions so you can see your project reach its full potential." },
-                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out."}
+                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out." }
             ]
         }
-    }    ,
+    },
     "book-cover-design": {
         hero: {
             title1: "Bring Your Vision to Life",
@@ -2115,10 +2121,10 @@
                 { icon: "Laptop", title: "Professional Execution", description: "Our Book Cover Design team has experience working with diverse clients and brands. We deliver with heart and clarity." },
                 { icon: "Eye", title: "Custom-Tailored Solutions", description: "We don't recycle templates. Your project is crafted from scratch to match your tone and the exact message you want to express." },
                 { icon: "CircleDollarSign", title: "Flexible Options", description: "Want more than the basics? Rely on us for comprehensive solutions so you can see your project reach its full potential." },
-                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out."}
+                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out." }
             ]
         }
-    }    ,
+    },
     "book-audio": {
         hero: {
             title1: "Bring Your Vision to Life",
@@ -2168,10 +2174,10 @@
                 { icon: "Laptop", title: "Professional Execution", description: "Our Book Audio team has experience working with diverse clients and brands. We deliver with heart and clarity." },
                 { icon: "Eye", title: "Custom-Tailored Solutions", description: "We don't recycle templates. Your project is crafted from scratch to match your tone and the exact message you want to express." },
                 { icon: "CircleDollarSign", title: "Flexible Options", description: "Want more than the basics? Rely on us for comprehensive solutions so you can see your project reach its full potential." },
-                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out."}
+                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out." }
             ]
         }
-    }    ,
+    },
     "book-trailer": {
         hero: {
             title1: "Bring Your Vision to Life",
@@ -2221,10 +2227,10 @@
                 { icon: "Laptop", title: "Professional Execution", description: "Our Book Trailer team has experience working with diverse clients and brands. We deliver with heart and clarity." },
                 { icon: "Eye", title: "Custom-Tailored Solutions", description: "We don't recycle templates. Your project is crafted from scratch to match your tone and the exact message you want to express." },
                 { icon: "CircleDollarSign", title: "Flexible Options", description: "Want more than the basics? Rely on us for comprehensive solutions so you can see your project reach its full potential." },
-                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out."}
+                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out." }
             ]
         }
-    }    ,
+    },
     "author-website-design": {
         hero: {
             title1: "Bring Your Vision to Life",
@@ -2274,10 +2280,10 @@
                 { icon: "Laptop", title: "Professional Execution", description: "Our Author Website Design team has experience working with diverse clients and brands. We deliver with heart and clarity." },
                 { icon: "Eye", title: "Custom-Tailored Solutions", description: "We don't recycle templates. Your project is crafted from scratch to match your tone and the exact message you want to express." },
                 { icon: "CircleDollarSign", title: "Flexible Options", description: "Want more than the basics? Rely on us for comprehensive solutions so you can see your project reach its full potential." },
-                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out."}
+                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out." }
             ]
         }
-    }    ,
+    },
     "book-publishing": {
         hero: {
             title1: "Bring Your Vision to Life",
@@ -2327,10 +2333,10 @@
                 { icon: "Laptop", title: "Professional Execution", description: "Our Book Publishing team has experience working with diverse clients and brands. We deliver with heart and clarity." },
                 { icon: "Eye", title: "Custom-Tailored Solutions", description: "We don't recycle templates. Your project is crafted from scratch to match your tone and the exact message you want to express." },
                 { icon: "CircleDollarSign", title: "Flexible Options", description: "Want more than the basics? Rely on us for comprehensive solutions so you can see your project reach its full potential." },
-                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out."}
+                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out." }
             ]
         }
-    }    ,
+    },
     "book-distribution": {
         hero: {
             title1: "Bring Your Vision to Life",
@@ -2380,10 +2386,10 @@
                 { icon: "Laptop", title: "Professional Execution", description: "Our Book Distribution team has experience working with diverse clients and brands. We deliver with heart and clarity." },
                 { icon: "Eye", title: "Custom-Tailored Solutions", description: "We don't recycle templates. Your project is crafted from scratch to match your tone and the exact message you want to express." },
                 { icon: "CircleDollarSign", title: "Flexible Options", description: "Want more than the basics? Rely on us for comprehensive solutions so you can see your project reach its full potential." },
-                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out."}
+                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out." }
             ]
         }
-    }    ,
+    },
     "children-s-book-printing": {
         hero: {
             title1: "Bring Your Vision to Life",
@@ -2433,10 +2439,10 @@
                 { icon: "Laptop", title: "Professional Execution", description: "Our Children's Book Printing team has experience working with diverse clients and brands. We deliver with heart and clarity." },
                 { icon: "Eye", title: "Custom-Tailored Solutions", description: "We don't recycle templates. Your project is crafted from scratch to match your tone and the exact message you want to express." },
                 { icon: "CircleDollarSign", title: "Flexible Options", description: "Want more than the basics? Rely on us for comprehensive solutions so you can see your project reach its full potential." },
-                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out."}
+                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out." }
             ]
         }
-    }    ,
+    },
     "book-illustration-services": {
         hero: {
             title1: "Bring Your Vision to Life",
@@ -2486,10 +2492,10 @@
                 { icon: "Laptop", title: "Professional Execution", description: "Our Book Illustration Services team has experience working with diverse clients and brands. We deliver with heart and clarity." },
                 { icon: "Eye", title: "Custom-Tailored Solutions", description: "We don't recycle templates. Your project is crafted from scratch to match your tone and the exact message you want to express." },
                 { icon: "CircleDollarSign", title: "Flexible Options", description: "Want more than the basics? Rely on us for comprehensive solutions so you can see your project reach its full potential." },
-                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out."}
+                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out." }
             ]
         }
-    }    ,
+    },
     "comic-book-illustration": {
         hero: {
             title1: "Bring Your Vision to Life",
@@ -2539,10 +2545,10 @@
                 { icon: "Laptop", title: "Professional Execution", description: "Our Comic Book Illustration team has experience working with diverse clients and brands. We deliver with heart and clarity." },
                 { icon: "Eye", title: "Custom-Tailored Solutions", description: "We don't recycle templates. Your project is crafted from scratch to match your tone and the exact message you want to express." },
                 { icon: "CircleDollarSign", title: "Flexible Options", description: "Want more than the basics? Rely on us for comprehensive solutions so you can see your project reach its full potential." },
-                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out."}
+                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out." }
             ]
         }
-    }    ,
+    },
     "children-s-book-illustration": {
         hero: {
             title1: "Bring Your Vision to Life",
@@ -2592,10 +2598,10 @@
                 { icon: "Laptop", title: "Professional Execution", description: "Our Children's Book Illustration team has experience working with diverse clients and brands. We deliver with heart and clarity." },
                 { icon: "Eye", title: "Custom-Tailored Solutions", description: "We don't recycle templates. Your project is crafted from scratch to match your tone and the exact message you want to express." },
                 { icon: "CircleDollarSign", title: "Flexible Options", description: "Want more than the basics? Rely on us for comprehensive solutions so you can see your project reach its full potential." },
-                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out."}
+                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out." }
             ]
         }
-    }    ,
+    },
     "book-binding-service": {
         hero: {
             title1: "Bring Your Vision to Life",
@@ -2645,10 +2651,10 @@
                 { icon: "Laptop", title: "Professional Execution", description: "Our Book Binding Service team has experience working with diverse clients and brands. We deliver with heart and clarity." },
                 { icon: "Eye", title: "Custom-Tailored Solutions", description: "We don't recycle templates. Your project is crafted from scratch to match your tone and the exact message you want to express." },
                 { icon: "CircleDollarSign", title: "Flexible Options", description: "Want more than the basics? Rely on us for comprehensive solutions so you can see your project reach its full potential." },
-                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out."}
+                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out." }
             ]
         }
-    }    ,
+    },
     "ghostwriting": {
         hero: {
             title1: "Bring Your Vision to Life",
@@ -2698,9 +2704,169 @@
                 { icon: "Laptop", title: "Professional Execution", description: "Our Ghostwriting team has experience working with diverse clients and brands. We deliver with heart and clarity." },
                 { icon: "Eye", title: "Custom-Tailored Solutions", description: "We don't recycle templates. Your project is crafted from scratch to match your tone and the exact message you want to express." },
                 { icon: "CircleDollarSign", title: "Flexible Options", description: "Want more than the basics? Rely on us for comprehensive solutions so you can see your project reach its full potential." },
-                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out."}
+                { icon: "FileText", title: "Feedback-Friendly Process", description: "You're involved throughout. We send drafts, ask for your thoughts, and revise based on your feedback. You'll never feel left out." }
             ]
         }
-    }
+    },
+
+
+
 };
 
+
+
+export const BOOK_MARKETING_AMAZON_PUBLISHING = {
+    "amazon-book-publishing": {
+        hero: {
+            title1: "Publish Your Book Worldwide With",
+            titleHighlight: "Professional Amazon Book",
+            title2: "Publishing Services",
+            description: "Getting your book published on Amazon can open doors to a global audience. Our Amazon book publishing services guide you through every step, from formatting to final upload, ensuring your book meets professional standards and stands out on the platform.",
+            descriptionHighlight: "Amazon book publishing services",
+            buttonText: "Publish your book on Amazon today.",
+            features: ["Global reach", "Professional formatting", "Easy process", "Full support"]
+        },
+        about: {
+            headingText: "Bring Your Book to Life",
+            headingHighlight: "With Amazon Publishing Experts",
+            imageSrc: "https://selfpublishing.com/wp-content/uploads/2020/06/amazon-kdp.jpg",
+            content: {
+                paragraph1: "Publishing on Amazon doesn’t have to feel overwhelming. We simplify the process by handling formatting, cover setup, metadata, and uploading so your book is ready for readers worldwide. Whether it's your first book or your next release, we ensure everything is done correctly and professionally.",
+                paragraph2Part1: "A well-published book builds trust and credibility with readers. That’s why our publishing approach focuses on quality and detail, similar to how we maintain standards in our ",
+                paragraph2Highlight: "book editing services",
+                paragraph2Part2: ". From manuscript to marketplace, we make sure your book is ready to succeed."
+            },
+            button1Text: "Let's Get Started",
+            button2Text: "Request Free Consultation"
+        },
+        trust: {
+            headingText: "What Happens When You Choose",
+            headingHighlight: "Amazon Publishing Professionals",
+            descriptionPart1: "You don’t need technical knowledge to publish your book. We handle the complex steps for you, just like we organize and refine content in our ",
+            descriptionHighlight: "proofreading services",
+            descriptionPart2: ", ensuring your book is polished and ready for readers worldwide.",
+            features: [
+                { icon: "MonitorDot", text: "Complete setup" },
+                { icon: "FileText", text: "Error-free formatting" },
+                { icon: "CircleDollarSign", text: "Publishing guidance" }
+            ],
+            button1Text: "Let's Get Started",
+            button2Text: "Request Free Consultation"
+        },
+        startJourney: {
+            title: "Start Your Amazon Publishing Journey Today",
+            description: "Share your story with the world. Let us help you publish your book on Amazon with confidence and professionalism.",
+            leftImage: "https://www.professionalwritershelp.com/images/cta-before.webp",
+            rightImage: "https://www.professionalwritershelp.com/images/cta-img-1.webp",
+            buttonText: "Request Free Consultation",
+            email: "info@professionalwritershelp.com"
+        },
+        skills: {
+            headingText: "Why Authors Choose",
+            headingHighlight: "Our Amazon Publishing Services",
+            headingEnd: "",
+            features: [
+                {
+                    icon: "Laptop",
+                    title: "Publishing Experts",
+                    description: "Our team understands Amazon KDP guidelines and ensures your book meets all platform requirements."
+                },
+                {
+                    icon: "Eye",
+                    title: "Professional Formatting",
+                    description: "We format your book for both print and digital versions, ensuring a clean and readable layout."
+                },
+                {
+                    icon: "CircleDollarSign",
+                    title: "Cost-Effective Solutions",
+                    description: "Our services are designed to be affordable while maintaining high publishing standards."
+                },
+                {
+                    icon: "FileText",
+                    title: "End-to-End Support",
+                    description: "From manuscript to live listing, we guide you through every step of the publishing process."
+                }
+            ]
+        }
+    },
+
+    "book-marketing": {
+        hero: {
+            title1: "Turn Your Book Into a",
+            titleHighlight: "Recognized Success With Our",
+            title2: "Professional Book Marketing Services",
+            description: "Writing a book is only the beginning. Getting it noticed is what truly matters. With our book marketing services, we help you reach the right audience, build your author presence, and give your book the visibility it deserves. Whether you're a new writer or an experienced author, we guide you every step of the way.",
+            descriptionHighlight: "book marketing services",
+            buttonText: "Promote your book today.",
+            features: ["Targeted promotion", "Audience growth", "Author branding", "Real results"]
+        },
+        about: {
+            headingText: "Reach the Right Readers",
+            headingHighlight: "With Expert Book Marketing Support",
+            imageSrc: "https://www.copypress.com/wp-content/uploads/2022/09/book-marketing-strategy.jpg",
+            content: {
+                paragraph1: "When you invest in book marketing, you give your work the attention it truly deserves. Our team helps you create a strategy tailored to your book, your audience, and your goals. From social media campaigns to online visibility, we make sure your book stands out in a crowded market while keeping your voice and message intact.",
+                paragraph2Part1: "Marketing a book is about more than just promotion. It's about connecting with readers who will value your story. That’s why our approach is thoughtful and strategic, similar to how we carefully craft narratives in our ",
+                paragraph2Highlight: "content writing services",
+                paragraph2Part2: ". We ensure your book reaches people who genuinely care about what you’ve written."
+            },
+            button1Text: "Let's Get Started",
+            button2Text: "Request Free Consultation"
+        },
+        trust: {
+            headingText: "Here's What You Get With",
+            headingHighlight: "Professional Book Marketing Services",
+            descriptionPart1: "You don’t need to figure everything out alone. We take your book and build a clear marketing path around it. Just like we structure ideas in our ",
+            descriptionHighlight: "digital marketing services",
+            descriptionPart2: ", we focus on making your book visible, engaging, and successful.",
+            features: [
+                { icon: "MonitorDot", text: "Strategic promotion" },
+                { icon: "FileText", text: "Audience targeting" },
+                { icon: "CircleDollarSign", text: "Sales growth focus" }
+            ],
+            button1Text: "Let's Get Started",
+            button2Text: "Request Free Consultation"
+        },
+        startJourney: {
+            title: "Start Marketing Your Book With Confidence",
+            description: "Your book deserves readers. Let us help you connect your story with the right audience and turn your hard work into real success.",
+            leftImage: "https://www.professionalwritershelp.com/images/cta-before.webp",
+            rightImage: "https://www.professionalwritershelp.com/images/cta-img-1.webp",
+            buttonText: "Request Free Consultation",
+            email: "info@professionalwritershelp.com"
+        },
+        skills: {
+            headingText: "Why Authors Trust",
+            headingHighlight: "Our Book Marketing Experts",
+            headingEnd: "",
+            features: [
+                {
+                    icon: "Laptop",
+                    title: "Experienced Marketers",
+                    description: "Our team understands the publishing market and knows how to position your book for maximum visibility and impact."
+                },
+                {
+                    icon: "Eye",
+                    title: "Custom Strategies",
+                    description: "We create personalized marketing plans based on your genre, audience, and goals instead of using generic methods."
+                },
+                {
+                    icon: "CircleDollarSign",
+                    title: "Affordable Solutions",
+                    description: "We offer flexible packages designed to give you real value without overwhelming your budget."
+                },
+                {
+                    icon: "FileText",
+                    title: "Transparent Process",
+                    description: "You stay informed at every step with clear updates, reports, and opportunities to provide feedback."
+                }
+            ]
+        }
+    },
+    meta: {
+        title: "Expert Book Marketing & Promotion Services | Reach More Readers",
+        description: "Grow your author brand and reach your target audience with our strategic book marketing services. Professional promotion for your latest release.",
+        keywords: "book marketing, book promotion, author branding, reach readers, marketing services",
+        canonical: "/bookMarketing"
+    }
+}

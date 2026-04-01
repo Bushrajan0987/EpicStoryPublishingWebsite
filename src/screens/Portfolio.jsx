@@ -6,8 +6,25 @@ import { PORTFOLIO_DATA, PORTFOLIO_CATEGORIES } from "../utils/portfoliodata";
 import { motion, AnimatePresence } from "framer-motion";
 import Header from "../components/Header/Header";
 import FinalCTASection from "../sections/Home/FinalCTASection";
+import StartJourney from "../sections/InnerServices/StartJourney";
+import useSEO from "../hooks/useSEO";
+
+const startJourney = {
+    title: "Start Your Book Audio Journey With Confidence",
+    description: "Quality Book Audio can elevate your brand and message. Hire our professionals to shape your idea into something lasting that means as much to others as it does to you.",
+    leftImage: "https://www.professionalwritershelp.com/images/cta-before.webp",
+    rightImage: "https://www.professionalwritershelp.com/images/cta-img-1.webp",
+    buttonText: "Request Free Consultation",
+    email: "info@professionalwritershelp.com"
+};
 
 export default function Portfolio() {
+    useSEO({
+        title: "Our Portfolio | Featured Book Masterpieces",
+        description: "Explore our curated collection of book masterpieces across multiple genres. See how we bring stories to life with precision and passion.",
+        keywords: "book portfolio, published books, cover design examples, author success stories",
+        canonical: "/portfolio"
+    });
     const [activeCategory, setActiveCategory] = useState("Fiction");
 
     const filteredPortfolio = PORTFOLIO_DATA.filter(item => item.category === activeCategory);
@@ -98,8 +115,10 @@ export default function Portfolio() {
                 </div>
             </section>
 
-            {/* CTA Section */}
-            <section className="py-24 bg-gray-900 text-white overflow-hidden relative">
+            {/* CTA Section */} 
+           <StartJourney data={startJourney} />
+
+            {/* <section className="py-24 bg-gray-900 text-white overflow-hidden relative">
                 <div className="max-w-5xl mx-auto px-4 text-center relative z-10">
                     <h2 className="text-4xl sm:text-6xl font-black mb-8 tracking-tighter">
                         Ready to Join Our <span className="text-[#E43D14]">Portfolio?</span>
@@ -114,7 +133,7 @@ export default function Portfolio() {
                     </Link>
                 </div>
                 <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-[#E43D14] opacity-[0.03] rounded-full blur-[120px]" />
-            </section>
+            </section> */}
 
             {/* Final Cta */}
             <FinalCTASection />

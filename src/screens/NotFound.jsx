@@ -3,9 +3,17 @@ import { motion } from 'framer-motion';
 import { useNavigate } from 'react-router-dom';
 import img404 from '../assets/404.png';
 import { Button } from '../components/Button/Button';
+import useSEO from '../hooks/useSEO';
 
 const NotFound = () => {
     const navigate = useNavigate();
+
+    useSEO({
+        title: "404 - Page Not Found | Epic Story Publishing",
+        description: "The page you're looking for doesn't exist. Return to Epic Story Publishing to explore our book writing and publishing services.",
+        keywords: "404, page not found, epicenter publishing",
+        canonical: "/404"
+    });
 
     return (
         <div className="flex flex-col items-center justify-center min-h-[80vh] px-4 text-center bg-[#fff] -mt-20">

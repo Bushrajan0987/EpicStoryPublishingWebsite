@@ -9,8 +9,15 @@ import BlogSection from "../sections/Home/BlogSection";
 import FinalCTASection from "../sections/Home/FinalCTASection";
 import PublishingPlatformsMarquee from "../components/Marque/Marque";
 import { Target, Palette, Sparkles, Rocket } from "lucide-react";
+import useSEO from "../hooks/useSEO";
 
 export default function Home() {
+    useSEO({
+        title: "Epic Story Publishing | Expert Book Writing Services",
+        description: "Begin your journey from manuscript to masterpiece. We provide professional book writing, editing, and publishing for authors today.",
+        keywords: "book publishing, ghostwriting, book design, author services, epic story publishing",
+        canonical: "/"
+    });
 
     const process = [
         {
