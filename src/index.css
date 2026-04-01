@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+}
+
+:root {
+  font-family: "Outfit", ui-sans-serif, system-ui, sans-serif;
+}
+
+
+
+/* Moved branding to centralized JS utility */
+
+
+.stats-progress-bar {
+    animation: statsProgressSlide 30s linear infinite;
+}
+
+@keyframes statsProgressSlide {
+    from {
+        transform: translateX(-100%);
+    }
+
+    to {
+        transform: translateX(100%);
+    }
+}
