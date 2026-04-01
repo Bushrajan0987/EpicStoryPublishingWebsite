@@ -14,19 +14,22 @@ import { SERVICES_DATA } from '../utils/innerServiceData';
 const InnerServices = () => {
     const { slug } = useParams();
     const [loading, setLoading] = useState(true);
+    const [renderedSlug, setRenderedSlug] = useState(slug);
     
     // Fetch data for the current slug. If not found, you can optionally fallback or return a 404/NotFound component.
     const pageData = SERVICES_DATA[slug];
 
     useEffect(() => {
-        // Trigger loading and scroll to top whenever the URL slug changes
-        setLoading(true);
+        // Scroll to top whenever the URL slug changes
         window.scrollTo(0, 0);
         
-        // Wait 2 seconds before showing content
+        setLoading(true);
+        setRenderedSlug(slug);
+        
+        // Wait before showing content
         const timer = setTimeout(() => {
             setLoading(false);
-        }, 1000);
+        }, 200);
 
         return () => clearTimeout(timer);
     }, [slug]);
